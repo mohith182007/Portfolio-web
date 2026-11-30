@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mohith S, cybersecurity portfolio</title>
+<meta name="description" content="Mohith S: cybersecurity student. Education, certifications, tools, internship and competitions.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">
+<style>
+:root{--bg:#FFFFFF;--soft:#F4F6F9;--ink:#0B1F3A;--mute:#4F5F78;--line:#DCE2EB;--acc:#0F766E;--hero:#0B1F3A;--hink:#F2F5FA;--hmute:#A9B6CC;--hacc:#2DD4BF;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A1322;--soft:#101B2F;--ink:#E7EDF6;--mute:#9AA8BF;--line:#22314A;--acc:#2DD4BF;--hero:#07101F;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0A1322;--soft:#101B2F;--ink:#E7EDF6;--mute:#9AA8BF;--line:#22314A;--acc:#2DD4BF;--hero:#07101F;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 "Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hero);z-index:10}
+a{color:inherit}a:focus-visible{outline:2px solid var(--hacc);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+.top,.vhead{background:var(--hero);color:var(--hink)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:.75rem 1.5rem;flex-wrap:wrap;padding:1.1rem 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:.92rem}
+.nav b{font-weight:600;font-size:1rem;text-decoration:none}
+.nav div{display:flex;gap:.4rem 1.25rem;flex-wrap:wrap;color:var(--hmute)}
+.nav a{text-decoration:none;padding:.15rem 0;border-bottom:2px solid transparent}.nav a:hover{color:var(--hink)}
+.nav a[aria-current="page"]{color:var(--hink);border-color:var(--hacc)}
+.view[hidden]{display:none}
+.vhead .in{padding:3.5rem 0 3rem;max-width:44rem}
+.vhead.home .in{padding:4.5rem 0 3.25rem}
+h1{font:600 clamp(2.2rem,6vw,3.2rem)/1.08 "Source Serif 4",Georgia,serif;letter-spacing:-.02em;margin:0 0 .75rem}
+.home h1{font-size:clamp(2.8rem,8vw,4.6rem);line-height:1.02}
+.role{font-size:1.12rem;color:var(--hacc);font-weight:500;margin:0 0 1.1rem}
+.vhead p.sum{color:var(--hmute);font-size:1.06rem;margin:0}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:2rem}
+.btn{display:inline-block;padding:.7rem 1.25rem;border-radius:4px;text-decoration:none;font-weight:600;font-size:.95rem;border:1px solid rgba(255,255,255,.3)}
+.btn.p{background:var(--hacc);border-color:var(--hacc);color:#06241F}.btn:hover{filter:brightness(1.08)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.12)}
+.stat{padding:1.4rem 1rem 1.6rem 0}
+.stat b{display:block;font:600 1.9rem/1 "Source Serif 4",Georgia,serif}.stat span{color:var(--hmute);font-size:.88rem}
+.sec{display:grid;grid-template-columns:14rem minmax(0,1fr);gap:1rem 3rem;padding:3rem 0;border-bottom:1px solid var(--line)}
+.sec:last-child{border-bottom:0}
+h2{font:600 1.5rem/1.2 "Source Serif 4",Georgia,serif;margin:0 0 .35rem}
+.hint{margin:0;color:var(--mute);font-size:.93rem}
+h3{font-size:1.08rem;font-weight:600;margin:0}
+.meta{color:var(--acc);font-weight:500;margin:.1rem 0 .9rem}
+p{margin:0 0 1rem}.mute{color:var(--mute)}
+ul{margin:0;padding-left:1.15rem}li{margin:0 0 .5rem;color:var(--mute)}li::marker{color:var(--acc)}li strong{color:var(--ink);font-weight:600}
+.pending{padding:.9rem 1.15rem;background:var(--soft);border-left:3px solid var(--line);color:var(--mute);margin:0}
+.nums{display:flex;gap:3rem;margin-bottom:1.25rem}
+.nums b{display:block;font:600 3.2rem/1 "Source Serif 4",Georgia,serif}.nums span{color:var(--mute);font-size:.92rem}
+.cert{display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem 2rem;padding:2rem 0;border-top:1px solid var(--line);align-items:start}
+.cert:first-child{border-top:0;padding-top:0}
+.shot{aspect-ratio:4/3;border:1px dashed var(--line);background:var(--soft);display:grid;place-items:center;text-align:center;padding:1rem;color:var(--mute);font-size:.85rem;overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:contain}
+.tag{display:inline-block;font-size:.8rem;font-weight:600;padding:.15rem .6rem;border:1px solid var(--line);border-radius:99px;color:var(--mute);margin-bottom:.6rem}
+.row{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:.25rem 2rem;padding:1rem 0;border-top:1px solid var(--line)}
+.row:first-child{border-top:0;padding-top:0}.row dt{font-weight:600}.row dd{margin:0;color:var(--mute)}.row dd strong{color:var(--ink);font-weight:600}
+dl{margin:0}
+.link{color:var(--acc);font-weight:600;text-underline-offset:4px}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:.92rem}
+footer .wrap{display:flex;gap:.5rem 2rem;flex-wrap:wrap;justify-content:space-between;padding:1.75rem 1.5rem 2.5rem}
+@media (max-width:46rem){.sec,.cert,.row{grid-template-columns:1fr}.sec{padding:2.25rem 0}.stats{grid-template-columns:1fr 1fr}.vhead .in,.vhead.home .in{padding:2.5rem 0 2.25rem}.shot{max-width:20rem}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><nav class="nav" aria-label="Pages"><b>Mohith S</b><div>
+<a href="#home">Home</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#tools">Tools</a><a href="#internship">Internship</a><a href="#competitions">Competitions</a></div></nav></div></header>
+
+<main>
+<section class="view" data-view="home" data-title="Home">
+  <div class="vhead home"><div class="wrap"><div class="in">
+    <h1>Mohith S</h1>
+    <p class="role">Cybersecurity: penetration testing, network security and AI security</p>
+    <p class="sum">Second-year BCA student at Jain University focused on information security and AI security, with three years of hands-on Kali Linux experience and a security internship at i TecSys.</p>
+    <div class="btns"><a class="btn p" href="mailto:smohith182007@gmail.com">Email me</a><a class="btn" href="https://tryhackme.com/p/smohith182007" target="_blank" rel="noopener">TryHackMe profile</a></div>
+  </div>
+  <div class="stats"><div class="stat"><b>6+</b><span>CTFs played</span></div><div class="stat"><b>2</b><span>CTFs won</span></div><div class="stat"><b>3 years</b><span>Kali Linux and Linux CLI</span></div><div class="stat"><b>i TecSys</b><span>Security internship</span></div></div></div></div>
+  <div class="wrap">
+    <div class="sec"><div><h2>How I got started</h2></div><div>
+      <p class="mute">I began with Kali Linux and the Linux command line, and I have used them hands-on for three years. Alongside that I worked through TryHackMe’s Pre-Security and Cyber Security paths, played in 6+ CTF competitions, and completed a security internship at i TecSys.</p>
+      <p class="pending">A few lines in my own words on what first pulled me into security will go here.</p></div></div>
+    <div class="sec"><div><h2>What I am learning</h2></div><div><ul>
+      <li><strong>AI security.</strong> Prompt injection, LLM red teaming and attacks on machine learning models.</li>
+      <li><strong>Web application testing.</strong> Getting started with bug bounty programs.</li>
+      <li><strong>Penetration testing and network security.</strong> Going deeper on the fundamentals.</li></ul></div></div>
+    <div class="sec"><div><h2>Where I am headed</h2></div><div><ul>
+      <li>Apply for research internships in AI security and machine learning.</li>
+      <li>Report real vulnerabilities through bug bounty programs.</li>
+      <li>Start an entry-level cybersecurity role by the time I graduate in 2028.</li></ul></div></div>
+  </div>
+</section>
+
+<section class="view" data-view="education" data-title="Education" hidden>
+  <div class="vhead"><div class="wrap"><div class="in"><h1>Education</h1><p class="sum">Where I am studying and what I focus on.</p></div></div></div>
+  <div class="wrap">
+    <div class="sec"><div><h2>Degree</h2><p class="hint">Expected 2028</p></div><div>
+      <h3>Bachelor of Computer Applications (BCA)</h3><p class="meta">Jain University. Currently in second year.</p>
+      <ul><li>Cybersecurity fundamentals</li><li>Networking</li><li>Programming in Python, C, C++ and Java</li></ul></div></div>
+    <div class="sec"><div><h2>Results</h2><p class="hint">Out of 10</p></div><dl><div class="row"><dt>Semester 1</dt><dd><strong>8.95</strong></dd></div><div class="row"><dt>Semester 2</dt><dd><strong>8.93</strong></dd></div></dl></div>
+    <div class="sec"><div><h2>Languages</h2></div><div><p class="mute">English, Hindi and Kannada.</p></div></div>
+  </div>
+</section>
+
+<section class="view" data-view="certifications" data-title="Certifications" hidden>
+  <div class="vhead"><div class="wrap"><div class="in"><h1>Certifications</h1><p class="sum">Learning paths and credentials.</p></div></div></div>
+  <div class="wrap"><div class="sec"><div><h2>Credentials</h2><p class="hint">Newest first</p></div><div>
+    <div class="cert"><div>
+      <span class="tag">Certified</span><h3>Dark Web Analyst</h3><p class="meta">IT Kraft</p>
+      <p class="mute">Certification in dark web analysis, issued by IT Kraft.</p></div></div>
+    <div class="cert"><div>
+      <span class="tag">Completed</span><h3>TryHackMe: AI Security path</h3><p class="meta">Guided labs</p>
+      <p class="mute">Hands-on labs in AI security.</p></div></div>
+    <div class="cert"><div>
+      <span class="tag">Completed</span><h3>Microsoft AI Red Teaming 101</h3><p class="meta">Microsoft</p>
+      <p class="mute">Training on attacking AI systems: prompt injection, multi-turn attacks, defenses and automating tests.</p></div></div>
+    <div class="cert"><div>
+      <span class="tag">Completed</span><h3>TryHackMe: Pre-Security and Cyber Security paths</h3><p class="meta">Guided labs</p>
+      <p class="mute">Foundational security concepts, safe attack methodology, and Linux and networking fundamentals applied to structured security scenarios.</p>
+      <a class="link" href="https://tryhackme.com/p/smohith182007" target="_blank" rel="noopener">View my profile</a></div></div>
+  </div></div></div>
+</section>
+
+<section class="view" data-view="tools" data-title="Tools" hidden>
+  <div class="vhead"><div class="wrap"><div class="in"><h1>Pentesting tools</h1><p class="sum">What I use, and what I use it for.</p></div></div></div>
+  <div class="wrap"><div class="sec"><div><h2>Toolkit</h2><p class="hint">Grouped by purpose</p></div>
+    <dl>
+      <div class="row"><dt>Scanning and recon</dt><dd><strong>Nmap.</strong> Network discovery, port scanning, service enumeration and vulnerability identification.</dd></div>
+      <div class="row"><dt>Traffic analysis</dt><dd><strong>Wireshark.</strong> Packet capture analysis and protocol inspection.</dd></div>
+      <div class="row"><dt>Web testing</dt><dd><strong>Burp Suite</strong> (basic).</dd></div>
+      <div class="row"><dt>AI security</dt><dd>Prompt injection and LLM red teaming, practised in Gandalf and Microsoft AI Red Teaming 101.</dd></div>
+      <div class="row"><dt>Environment</dt><dd><strong>Kali Linux</strong> and the <strong>Linux CLI</strong>, three years of hands-on use.</dd></div>
+      <div class="row"><dt>Programming</dt><dd><strong>Python</strong>, C, C++ and Java.</dd></div>
+      <div class="row"><dt>Networking and SASE</dt><dd>TCP/IP, subnetting, routing, IP allocation and troubleshooting. <strong>Cato Networks</strong> and <strong>GuardiCore</strong> for secure access and microsegmentation.</dd></div>
+    </dl></div></div>
+</section>
+
+<section class="view" data-view="internship" data-title="Internship" hidden>
+  <div class="vhead"><div class="wrap"><div class="in"><h1>Internship</h1><p class="sum">Hands-on work in network security and SASE operations.</p></div></div></div>
+  <div class="wrap"><div class="sec"><div><h2>i TecSys</h2><p class="hint">Bangalore</p></div><div>
+    <h3>Security Intern</h3><p class="meta">Network security and SASE operations</p>
+    <ul>
+      <li>Ran <strong>Nmap</strong> scans for network discovery, port scanning, service enumeration and vulnerability identification.</li>
+      <li>Used <strong>Wireshark</strong> for packet capture analysis and for troubleshooting network traffic and protocols.</li>
+      <li>Handled ping tests, routing analysis and IP allocation planning for network configuration and connectivity checks.</li>
+      <li>Worked on subnetting, TCP/IP, routing and switching fundamentals.</li>
+      <li>Worked with <strong>Cato Networks</strong> and <strong>GuardiCore</strong> for secure access and microsegmentation.</li>
+      <li>Documented scan results, network observations and security findings for internal reporting.</li></ul></div></div></div>
+</section>
+
+<section class="view" data-view="competitions" data-title="Competitions" hidden>
+  <div class="vhead"><div class="wrap"><div class="in"><h1>Competitions</h1><p class="sum">Capture the flag events I have played.</p></div></div></div>
+  <div class="wrap"><div class="sec"><div><h2>CTFs</h2><p class="hint">Results</p></div><div>
+    <div class="nums"><div><b>6+</b><span>competitions played</span></div><div><b>2</b><span>competitions won</span></div></div>
+    <p class="pending">Event names, placements and write-ups will be listed here.</p></div></div></div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>Mohith S, Bangalore, Karnataka</span><span><a class="link" href="mailto:smohith182007@gmail.com">smohith182007@gmail.com</a></span></div></footer>
+
+<script>
+(function(){
+  var views=[].slice.call(document.querySelectorAll('.view')),links=[].slice.call(document.querySelectorAll('.nav a'));
+  function show(){
+    var h=(location.hash||'').slice(1),cur=views.filter(function(v){return v.dataset.view===h})[0]||views[0];
+    views.forEach(function(v){v.hidden=v!==cur});
+    links.forEach(function(a){if(a.getAttribute('href')==='#'+cur.dataset.view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+    document.title=(cur.dataset.title==='Home'?'':cur.dataset.title+' | ')+'Mohith S, cybersecurity portfolio';
+    window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange',show);show();
+})();
+</script>
+</body>
+</html>
